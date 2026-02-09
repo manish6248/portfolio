@@ -312,7 +312,7 @@ const achievementSection = {
       title: "2nd Place in Code for Good Hackathon",
       subtitle:
         "Secured 2nd place in Code for Good Hackathon (February 2025) for developing a blockchain-based web application.",
-      image: require("./assets/images/codeInLogo.webp"),
+      image: "/codeInLogo.webp",
       imageAlt: "Hackathon Award",
       footerLink: [
         {
