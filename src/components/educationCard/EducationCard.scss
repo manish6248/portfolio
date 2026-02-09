@@ -1,0 +1,105 @@
+@import "../../_globalColor";
+
+.education-card {
+  display: flex;
+  flex-direction: row;
+  padding: 2rem;
+  background: $lightBackground1;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease;
+  border: 1px solid $lightBorder1;
+}
+
+.dark-mode .education-card {
+  background: $darkCardBG;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.education-card:hover {
+  transform: scale(1.02);
+}
+
+.education-head {
+  display: flex;
+  flex-direction: row;
+}
+
+.education-text-school {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: $primaryColor;
+}
+
+.education-roundedimg {
+  object-fit: contain;
+  background: white;
+  padding: 10px;
+  margin-right: 2rem;
+  width: 6rem;
+  height: 6rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+}
+
+.education-card-right {
+  flex: 1;
+}
+
+.education-text-subHeader {
+  color: $subTitle;
+  font-weight: 700;
+  font-size: 20px;
+  margin: 5px 0;
+  line-height: normal;
+}
+
+.education-text-duration {
+  color: $accentColor;
+  font-size: 16px;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.education-text-desc {
+  margin-top: 1rem;
+  font-size: 16px;
+  line-height: 1.6;
+  color: $subTitle;
+}
+
+.education-text-bullets>ul {
+  margin-top: 1rem;
+  padding-left: 1.2rem;
+}
+
+.education-card-border {
+  display: none; // Hiding the old border style for a cleaner look
+}
+
+/* Media Query */
+
+@media (max-width: 768px) {
+  .education-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  .education-roundedimg {
+    margin-right: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  .education-text-school {
+    font-size: 22px;
+  }
+
+  .education-text-subHeader {
+    font-size: 18px;
+  }
+}

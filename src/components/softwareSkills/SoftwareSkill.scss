@@ -1,0 +1,52 @@
+@import "../../_globalColor";
+
+.dev-icons {
+  padding-left: 0;
+  list-style: none;
+  font-size: 3.5rem;
+  margin: 2rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.software-skill-inline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+.software-skill-inline>i {
+  color: $subTitle;
+  filter: grayscale(100%);
+  transition: all 0.3s ease;
+}
+
+.software-skill-inline:hover {
+  transform: translateY(-8px) scale(1.1);
+}
+
+.software-skill-inline:hover>i {
+  color: $primaryColor;
+  filter: grayscale(0%);
+  text-shadow: 0 10px 20px rgba(108, 99, 255, 0.3);
+}
+
+.software-skill-inline>p {
+  color: $subTitle;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+.software-skill-inline:hover>p {
+  opacity: 1;
+  transform: translateY(0);
+  color: $primaryColor;
+}

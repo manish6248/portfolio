@@ -1,0 +1,141 @@
+@import "../../_globalColor";
+
+.experience-card {
+  position: relative;
+  background-color: $lightBackground1;
+  box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  border: 1px solid $lightBorder1;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+}
+
+.experience-card-dark {
+  position: relative;
+  background-color: $darkCardBG;
+  box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+}
+
+.experience-card:hover,
+.experience-card-dark:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.3);
+}
+
+.experience-banner {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background: $experienceCardBannerLG;
+  height: 10rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.experience-blurred_div {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(4px);
+}
+
+.experience-div-company {
+  position: relative;
+  z-index: 1;
+}
+
+.experience-text-company {
+  text-align: center;
+  padding: 1rem;
+  margin: 0;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.experience-roundedimg {
+  position: absolute;
+  bottom: -40px;
+  width: 80px;
+  height: 80px;
+  background: #fff;
+  padding: 5px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  z-index: 2;
+  left: 50%;
+  transform: translateX(-50%);
+  object-fit: contain;
+}
+
+.experience-text-details {
+  padding: 2.5rem 1.5rem 1.5rem;
+  text-align: center;
+}
+
+.experience-text-role {
+  color: $primaryColor;
+  font-weight: 800;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.experience-text-date {
+  color: $subTitle;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.experience-text-desc {
+  font-size: 16px;
+  line-height: 1.6;
+  color: $subTitle;
+}
+
+.dark-mode-text {
+  color: $textColorDark !important;
+}
+
+.experience-card-footer {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.dark-mode .experience-card-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.experience-letter-icon {
+  color: $primaryColor;
+  font-size: 1.8rem;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.experience-letter-icon:hover {
+  transform: scale(1.2) rotate(5deg);
+  color: $secondaryColor;
+}
+
+/* Media Query */
+@media (max-width: 768px) {
+  .experience-text-role {
+    font-size: 20px;
+  }
+
+  .experience-text-company {
+    font-size: 20px;
+  }
+}
